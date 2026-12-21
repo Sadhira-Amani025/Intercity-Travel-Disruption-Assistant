@@ -1,0 +1,16 @@
+from sqlalchemy import Column, DateTime, Integer, String, func
+
+from app.database.connection import Base
+
+
+class User(Base):
+    """Registered traveler account."""
+
+    __tablename__ = "users"
+
+    id = Column(Integer, primary_key=True, index=True)
+    full_name = Column(String(120), nullable=False)
+    email = Column(String(255), unique=True, index=True, nullable=False)
+    mobile_number = Column(String(20), nullable=False)
+    hashed_password = Column(String(255), nullable=False)
+    created_at = Column(DateTime(timezone=True), server_default=func.now(), nullable=False)
