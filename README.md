@@ -1,10 +1,23 @@
 # Intercity Travel Disruption Assistant (TravelAssist)
 
-**Module 1: Home Page and Authentication System**
+**Home Page and Authentication System**
 
 TravelAssist is a modern full-stack web application designed to help intercity travelers recover from train delays, bus cancellations, missed connections, and major travel disruptions. Module 1 establishes the responsive six-section landing page, traveler registration and login, administrator login, role-based access control (RBAC), and SQLite database persistence.
 
 ---
+**Key Features**
+**Traveler Platform**
+
+Authentication & OTP Recovery: Registration with Indian 10-digit mobile number validation, bcrypt password hashing, JWT session auth, and 6-digit email OTP password reset.
+
+Smart Journey Recovery Dashboard: Submit disrupted journey details and view ranked Direct, Connecting, and Multi-Modal route cards with filters (AI Recommended, Cheapest, Fastest, Earliest Departure, Fewest Transfers, Transport Type, Route Type, Max Duration) and side-by-side comparison.
+
+Dynamic Bus Handling & Official Booking Links: Displays "Multiple departure times available" for multi-schedule buses without inventing times, and provides direct links to portals such as IRCTC, ConfirmTkt, RedBus, and IndiGo.
+
+AI Recovery Assistant (NLP Chat): Conversational assistant backed by rule/regex intent extraction and SQLite session memory (chat_sessions, chat_messages, conversation_context).
+
+Previous Searches & Recovery Plans: Save search snapshots, bookmark recovery routes, and track Saved vs. Recovered plans.
+------
 
 ## Technology Stack
 
